@@ -1,0 +1,36 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CCCD_OCR_Schema",
+  "type": "object",
+  "properties": {
+    "citizen_id": {
+      "type": "string",
+      "pattern": "^[0-9]{12}$",
+      "description": "Số căn cước công dân gồm chính xác 12 chữ số"
+    },
+    "full_name": {
+      "type": "string",
+      "description": "Họ và tên đầy đủ viết bằng chữ in hoa có dấu"
+    },
+    "birthday": {
+      "type": "string",
+      "format": "date",
+      "description": "Ngày tháng năm sinh của công dân định dạng YYYY-MM-DD"
+    },
+    "address": {
+      "type": "string",
+      "description": "Địa chỉ thường trú in ở mặt sau của thẻ CCCD"
+    },
+    "expiry_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Ngày hết hạn hiệu lực của thẻ CCCD định dạng YYYY-MM-DD"
+    }
+  },
+  "required": [
+    "citizen_id",
+    "full_name",
+    "birthday",
+    "address"
+  ]
+}
